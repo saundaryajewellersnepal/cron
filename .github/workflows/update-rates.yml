@@ -1,9 +1,7 @@
 name: Update rates.json
 
 on:
-  schedule:
-    # Runs daily at 11:00 NPT (UTC+5:45) -> 05:15 UTC (GitHub cron uses UTC)
-    - cron: '15 5 * * *'
+  # Daily schedule now runs on the Cloudflare Worker (cloudflare/); this is a manual fallback
   workflow_dispatch: {}
 
 permissions:
