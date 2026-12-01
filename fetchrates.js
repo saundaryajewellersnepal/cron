@@ -4,7 +4,7 @@ import fetch from "node-fetch";
 import { JSDOM } from "jsdom";
 import { fileURLToPath } from "url";
 
-const url = "https://www.ashesh.com.np/gold/widget.php?api=7700y5p514&header_color=0077e5";
+const url = "https://www.ashesh.com.np/gold/widget.php?api=1801z8q188&header_color=0077e5";
 
 /**
  * Fetches gold/silver rates from Ashesh and saves to rates.json
@@ -62,6 +62,8 @@ export async function fetchRates() {
       console.log(`Found ${tables.length} <table> elements.`);
       const numericMatches = html.match(/\d{1,3}(?:,\d{3})*(?:\.\d+)?/g) || [];
       console.log(`Found ${numericMatches.length} numeric-like values in HTML.`);
+      // Don't overwrite good data with an empty list
+      throw new Error("No rates parsed from response");
     }
 
     // ✅ Save result
@@ -74,6 +76,8 @@ export async function fetchRates() {
     console.log("✅ Gold & silver rates updated successfully!");
   } catch (error) {
     console.error("❌ Error fetching rates:", error.message || error);
+    // Surface failures so the workflow run goes red instead of silently passing
+    process.exitCode = 1;
   }
 }
 
