@@ -1,0 +1,10 @@
+name = "rates-worker"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+# 11:00 NPT (UTC+5:45) -> 05:15 UTC (Cloudflare cron uses UTC)
+crons = ["15 5 * * *"]
+
+# GitHub token is stored as a secret, not here:
+#   npx wrangler secret put GITHUB_TOKEN
