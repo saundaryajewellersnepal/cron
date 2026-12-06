@@ -1,35 +1,35 @@
 {
-  "lastUpdated": "2026-12-05T05:15:31.858Z",
+  "lastUpdated": "2026-12-06T05:15:31.471Z",
   "rates": [
     {
       "item": "Gold Hallmark",
       "unit": "Tola",
-      "rate": "251000"
+      "rate": "257200"
     },
     {
       "item": "Gold Tajabi",
       "unit": "Tola",
-      "rate": "248500"
+      "rate": "254600"
     },
     {
       "item": "Silver",
       "unit": "Tola",
-      "rate": "3275"
+      "rate": "3395"
     },
     {
       "item": "Gold Hallmark",
       "unit": "10 gram",
-      "rate": "215190"
+      "rate": "220510"
     },
     {
       "item": "Gold Tajabi",
       "unit": "10 gram",
-      "rate": "213038"
+      "rate": "218305"
     },
     {
       "item": "Silver",
       "unit": "10 gram",
-      "rate": "2808"
+      "rate": "2910.5"
     }
   ]
 }
