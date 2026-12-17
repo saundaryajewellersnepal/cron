@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:15:31.524Z",
+  "lastUpdated": "2026-12-17T05:15:31.245Z",
   "rates": [
     {
       "item": "Gold Hallmark",
@@ -14,7 +14,7 @@
     {
       "item": "Silver",
       "unit": "Tola",
-      "rate": "3125"
+      "rate": "3150"
     },
     {
       "item": "Gold Hallmark",
@@ -29,7 +29,7 @@
     {
       "item": "Silver",
       "unit": "10 gram",
-      "rate": "2679"
+      "rate": "2700"
     }
   ]
 }
